@@ -32,16 +32,16 @@ class AutoMediaService : MediaLibraryService() {
         listOf(
             buildPlayableItem(
                 id = "radio_1",
-                title = "Örnek Pop Radyo (98.0 FM)",
+                title = "Joy Türk",
                 artist = "Canlı Yayın",
                 // Kendi geçerli radyo akış URL'nizi buraya ekleyin (MP3/AAC/HLS)
-                uri = "https://example.com/streams/pop-radio.mp3"
+                uri = "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_SC"
             ),
             buildPlayableItem(
                 id = "radio_2",
-                title = "Örnek Akustik Radyo (101.4 FM)",
+                title = "Süper FM",
                 artist = "Canlı Yayın",
-                uri = "https://example.com/streams/acoustic-radio.mp3"
+                uri = "https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER_FM_SC"
             )
         )
     }
