@@ -1,0 +1,89 @@
+#EXTM3U
+#EXTINF:-1 group-title="Türkiye Radyoları",Radyo Seymen
+http://yayin.radyoseymen.com.tr:1070/stream
+#EXTINF:-1 group-title="Türkiye Radyoları",Park FM
+https://stream.netradyom.com/listen/parkfm/radio.mp3
+#EXTINF:-1 group-title="Türkiye Radyoları",Megasite
+https://stream.netradyom.com/listen/megasite/radio.mp3
+#EXTINF:-1 group-title="Türkiye Radyoları",Kral FM
+https://dygedge2.radyotvonline.net/kralfm/playlist.m3u8
+#EXTINF:-1 group-title="Türkiye Radyoları",Kral Pop
+https://ssldyg.radyotvonline.com/smil/smil:kralpop.smil/playlist.m3u8
+#EXTINF:-1 group-title="Türkiye Radyoları",PowerTürk
+http://live.powerapp.com.tr/powerturk/mpeg/icecast.audio?/;stream.mp3
+#EXTINF:-1 group-title="Türkiye Radyoları",Power FM
+http://powerfm.listenpowerapp.com/powerfm/mpeg/icecast.audio
+#EXTINF:-1 group-title="Türkiye Radyoları",Power Pop
+http://powerpop.listenpowerapp.com/powerpop/mpeg/icecast.audio
+#EXTINF:-1 group-title="Türkiye Radyoları",Süper FM
+http://playerservices.streamtheworld.com/api/livestream-redirect/SUPER_FM128AAC.aac
+#EXTINF:-1 group-title="Türkiye Radyoları",Süper FM 2
+http://playerservices.streamtheworld.com/api/livestream-redirect/SUPER2.mp3
+#EXTINF:-1 group-title="Türkiye Radyoları",Metro FM
+http://playerservices.streamtheworld.com/api/livestream-redirect/METRO_FM.mp3
+#EXTINF:-1 group-title="Türkiye Radyoları",JoyTürk
+http://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK128AAC.aac
+#EXTINF:-1 group-title="Türkiye Radyoları",Joy FM
+http://playerservices.streamtheworld.com/api/livestream-redirect/JOY_FM.mp3
+#EXTINF:-1 group-title="Türkiye Radyoları",Virgin Radio Türkiye
+http://playerservices.streamtheworld.com/api/livestream-redirect/VIRGIN_RADIO_SC
+#EXTINF:-1 group-title="Türkiye Radyoları",Radyo Fenomen
+http://live.radyofenomen.com/fenomen/256/icecast.audio
+#EXTINF:-1 group-title="Türkiye Radyoları",Radyo Fenomen Rap
+https://listen.radyofenomen.com/fenomenrap/128/icecast.audio
+#EXTINF:-1 group-title="Türkiye Radyoları",Radyo Fenomen Türkçe Rap
+https://listen.radyofenomen.com/fenomenturkrap/128/icecast.audio
+#EXTINF:-1 group-title="Türkiye Radyoları",Number1 Türk Rap
+https://n10101m.mediatriple.net/trrap
+#EXTINF:-1 group-title="Türkiye Radyoları",Pal FM
+https://moondigitaledge.radyotvonline.net/palfm/playlist.m3u8
+#EXTINF:-1 group-title="Türkiye Radyoları",Pal Station
+https://moondigitaledge.radyotvonline.net/palstation/playlist.m3u8
+#EXTINF:-1 group-title="Türkiye Radyoları",Radyo Viva
+https://moondigitaledge.radyotvonline.net/radyoviva/playlist.m3u8
+#EXTINF:-1 group-title="Türkiye Radyoları",Show Radyo
+http://46.20.3.229/
+#EXTINF:-1 group-title="Türkiye Radyoları",Alem FM
+http://turkmedya.radyotvonline.com/turkmedya/alemfm.stream/playlist.m3u8
+#EXTINF:-1 group-title="Türkiye Radyoları",Kent FM
+https://moondigitaledge.radyotvonline.net/kentfm/playlist.m3u8
+#EXTINF:-1 group-title="Türkiye Radyoları",Slow Türk
+https://radyo.dogannet.tv/slowturk
+#EXTINF:-1 group-title="Türkiye Radyoları",JoyTürk Akustik
+http://playerservices.streamtheworld.com/api/livestream-redirect/JOYTURK_AKUSTIK_SC
+#EXTINF:-1 group-title="Türkiye Radyoları",Retro Türk
+http://playerservices.streamtheworld.com/api/livestream-redirect/RETROTURK_SC
+#EXTINF:-1 group-title="Türkiye Radyoları",Pal Nostalji
+https://moondigitaledge.radyotvonline.net/palnostalji/playlist.m3u8
+#EXTINF:-1 group-title="Türkiye Radyoları",Pal Slow
+http://shoutcast.radyogrup.com:2020/
+#EXTINF:-1 group-title="Türkiye Radyoları",Pal Akustik
+http://shoutcast.radyogrup.com:2030/
+#EXTINF:-1 group-title="Türkiye Radyoları",Radyo 45'lik
+http://stream.radyo45lik.com:4545/stream
+#EXTINF:-1 group-title="Türkiye Radyoları",Radyo Dejavu
+http://radyodejavu.canliyayinda.com:8054/
+#EXTINF:-1 group-title="Türkiye Radyoları",TRT Radyo 3
+https://rd-trtradyo3.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 group-title="Türkiye Radyoları",TRT Türkü
+https://ssl4.radyotvonline.com/radyohome/trtturku.stream_aac/playlist.m3u8
+#EXTINF:-1 group-title="Türkiye Radyoları",TRT Nağme
+https://ssl4.radyotvonline.com/radyohome/trtnagme.stream_aac/playlist.m3u8
+#EXTINF:-1 group-title="Türkiye Radyoları",Türkülerle Türkiye
+https://moondigitaledge.radyotvonline.net/turkulerleturkiye/playlist.m3u8
+#EXTINF:-1 group-title="Türkiye Radyoları",Radyo Alaturka
+http://stream.radyoalaturka.com.tr:9100/index.html?sid=1
+#EXTINF:-1 group-title="Türkiye Radyoları",Pal Doğa
+https://ssl4.radyotvonline.com/radyohome/paldogahome.stream_aac/playlist.m3u8
+#EXTINF:-1 group-title="Türkiye Radyoları",NTV Radyo
+http://ntvrdsc.radyotvonline.com/
+#EXTINF:-1 group-title="Türkiye Radyoları",Radyo 7
+http://canliyayin.radyo7.com/
+#EXTINF:-1 group-title="Türkiye Radyoları",Radyo Voyage
+http://voyagewmp.radyotvonline.com/
+#EXTINF:-1 group-title="Türkiye Radyoları",Joy Jazz
+http://playerservices.streamtheworld.com/api/livestream-redirect/JOY_JAZZ_SC
+#EXTINF:-1 group-title="Türkiye Radyoları",Açık Radyo
+https://stream.34bit.net/ar.opus
+#EXTINF:-1 group-title="Türkiye Radyoları",The Rock Radio
+https://moondigitaledge.radyotvonline.net/therockradio/playlist.m3u8
